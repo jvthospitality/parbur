@@ -1,0 +1,6 @@
+# Private creative material
+/references/
+/previews/
+/[Bb]rief.*
+/*[ _-][Bb]rief.*
+/.DS_Store
