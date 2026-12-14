@@ -173,12 +173,15 @@ p strong { font-weight: 600; color: var(--ivory); }
   .copy strong { display: block; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .moving .shot:not(.playing) { animation: breathe 23s ease-in-out alternate infinite; }
+  /* Start partway into the glide so the camera is already moving on arrival. */
+  .moving .shot:not(.playing) {
+    animation: breathe 18s cubic-bezier(.3, 0, .7, 1) -3s infinite alternate;
+  }
   .moving .sound[aria-pressed=true] path { transform-origin: center; animation: crackle .56s ease-in-out var(--delay, 0s) infinite alternate; }
   .sound path:nth-child(2n) { --delay: -.45s; }
   .sound path:nth-child(3n) { --delay: -.24s; }
   .sound { transition: background-color .25s, border-color .25s; }
-  @keyframes breathe { to { transform: scale(1.045); } }
+  @keyframes breathe { to { transform: scale(1.07); } }
   @keyframes crackle { to { transform: scaleY(.36); } }
 }
 @media (prefers-reduced-motion: reduce) {
