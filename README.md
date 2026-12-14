@@ -24,4 +24,4 @@ Run `python3 -m http.server 8124 --bind 127.0.0.1` in this directory and open [t
 
 Check 360 × 640, 390 × 844, 768 × 1024 and 1440 × 900. Verify no clipping or horizontal scrolling, readable text, the connected edge of the bun, sound, pointer, keyboard, reduced motion and a clean console. Check the first load stays below 1.5 MB without optional video.
 
-Publish the repository root from `main` with GitHub Pages after approval. Use the actual Pages URL for `og:url` and the absolute path to `assets/share.jpg` for `og:image` in `index.html`. Leave local resource paths relative so a project subdirectory works.
+[PARBUR on GitHub Pages](https://jvthospitality.github.io/parbur/) is served from the root of the `main` branch. Keep local asset paths relative and update `og:url` and `og:image` if the public URL changes.
