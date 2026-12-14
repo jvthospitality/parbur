@@ -86,7 +86,6 @@ header {
 .brand { display: flex; align-items: center; gap: .42em; font-size: clamp(1.19rem, 6.2vw, 2.125rem); color: var(--gold); }
 .brand img { width: 1.62em; height: auto; }
 .brand strong { display: block; font: 680 1em/1 Montserrat, sans-serif; letter-spacing: .075em; }
-.brand span { display: block; margin-top: .24em; font-size: .52em; font-weight: 500; line-height: 1; letter-spacing: .047em; text-align: center; }
 .sound {
   border: 1px solid #ebcf8752;
   padding-inline: 1.05em;
@@ -147,7 +146,6 @@ p strong { font-weight: 600; color: var(--ivory); }
       linear-gradient(180deg, #12111096, transparent 30% 82%, #12111073);
   }
   .brand { font-size: clamp(1.15rem, min(2.48vw, 5.4svh), 2.75rem); }
-  .brand span { font-size: .46em; letter-spacing: .103em; }
   .sound { padding-inline: 1.3em; font-size: clamp(.875rem, 1.09vw, 1.125rem); min-height: max(2.75rem, 3em); }
   .copy {
     left: max(var(--gutter), env(safe-area-inset-left));
