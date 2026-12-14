@@ -24,4 +24,4 @@ Run `python3 -m http.server 8124 --bind 127.0.0.1` in this directory and open [t
 
 Check 360 × 640, 390 × 844, 768 × 1024 and 1440 × 900. Verify no clipping or horizontal scrolling, readable text, the connected edge of the bun, sound, pointer, keyboard, reduced motion and a clean console. Check the first load stays below 1.5 MB without optional video.
 
-[PARBUR on GitHub Pages](https://jvthospitality.github.io/parbur/) is served from the root of the `main` branch. Keep local asset paths relative and update `og:url` and `og:image` if the public URL changes.
+[PARBUR on GitHub Pages](https://parbur.com/) is served from the root of the `main` branch. Keep local asset paths relative and update `CNAME`, the canonical link, `og:url` and `og:image` if the public URL changes.
